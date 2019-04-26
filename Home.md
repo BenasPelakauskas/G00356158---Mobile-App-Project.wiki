@@ -1,4 +1,4 @@
-Welcome to the G00356158---Mobile-App-Project User Guide!
+Welcome to the G00356158---Mobile-App-Project User Guide! -- IONIC 3
 
 Upon opening the app, the browser opens on the home page. 
 This app is about tourism in Mullagh, Co. Cavan, providing you with information relating to the history of
